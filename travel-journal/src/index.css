@@ -1,0 +1,71 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Inter, sans-serif;
+}
+/* Header styles */
+.header {
+  background-color: #f55a5a;
+  padding: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+.title {
+  font-size: 2rem;
+  color: white;
+  font-weight: 300;
+}
+.globe {
+  width: 40px;
+  height: auto;
+}
+/* end Header styles */
+
+/* Card styles */
+.card-container {
+  display: flex;
+  width: 60%;
+  margin: 100px auto;
+  gap: 16px;
+  align-items: center;
+}
+.fuji-image {
+  width: 250px;
+  height: 350px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+}
+.location-text {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+.location-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 500;
+  color: gray;
+}
+.location-link {
+  color: gray;
+}
+.card-title {
+  font-size: 3rem;
+  margin-bottom: 32px;
+}
+.dates-text {
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.card-text {
+  width: 75%;
+}
