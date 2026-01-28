@@ -2,7 +2,7 @@ import { useState } from "react";
 import locationIcon from "../assets/marker.png";
 import fuji from "../assets/fuji.png";
 
-function Card() {
+function Card(props) {
   return (
     <>
       <section className="card-container">
@@ -15,7 +15,7 @@ function Card() {
                 alt="location marker"
                 className="location-icon"
               />
-              <p className="country-name">Japan</p>
+              <p className="country-name">{props.country}</p>
             </div>
             <div className="location-link">
               <a href="#" className="location-link">
@@ -23,13 +23,9 @@ function Card() {
               </a>
             </div>
           </div>
-          <h2 className="card-title">Mount Fuji</h2>
-          <p className="dates-text">12 Jan 2021 - 24 Jan 2021</p>
-          <p className="card-text">
-            Mount Fuji is the tallest mountain in Japan, standing at 3,776
-            meters (12,380 feet). Mount Fuji is the single most popular tourist
-            site in Japan, for both Japanese and foreign tourists.
-          </p>
+          <h2 className="card-title">{props.location}</h2>
+          <p className="dates-text">{props.date}</p>
+          <p className="card-text">{props.desc}</p>
         </div>
       </section>
     </>

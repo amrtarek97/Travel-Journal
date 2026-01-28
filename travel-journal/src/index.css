@@ -46,6 +46,9 @@ body {
   gap: 16px;
   align-items: center;
 }
+.location-icon {
+  width: 16px;
+}
 .location-name {
   display: flex;
   align-items: center;
