@@ -6,7 +6,7 @@ function Card() {
   return (
     <>
       <section className="card-container">
-        <img src={fuji} alt="image of mount Fuji" className="fuji-image" />
+        <img src={fuji} alt="image of mount Fuji" className="main-image" />
         <div className="card-right">
           <div className="location-text">
             <div className="location-name">

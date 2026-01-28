@@ -34,7 +34,7 @@ body {
   gap: 16px;
   align-items: center;
 }
-.fuji-image {
+.main-image {
   width: 250px;
   height: 350px;
   object-fit: cover;
